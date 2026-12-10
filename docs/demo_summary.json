@@ -1,0 +1,33 @@
+{
+  "cohort": {
+    "n_students": 48,
+    "seed": 42,
+    "model_version": "synthetic-churn-v1.2",
+    "mean_risk": 0.5361,
+    "bands": {
+      "High": 15,
+      "Medium": 18,
+      "Low": 15
+    },
+    "synthetic": true,
+    "note": "Synthetic Harborview Online cohort. Not Collegis or any real student data."
+  },
+  "push": {
+    "batch_id": "batch-demo-001",
+    "contract_version": "1.2.0",
+    "n_scores": 48,
+    "n_contacts_created": 48,
+    "n_contacts_updated": 0,
+    "n_tasks_created": 33,
+    "n_rejected": 0,
+    "rejections": [],
+    "synthetic": true
+  },
+  "crm": {
+    "n_contacts": 48,
+    "n_tasks": 33,
+    "n_events": 81
+  },
+  "contract_version": "1.2.0",
+  "synthetic": true
+}
