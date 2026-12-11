@@ -2,6 +2,8 @@
 
 **FDE case study: discovery → CRM integration → rollout / handoff for student risk scores.**
 
+**[Live demo: https://crm-score-push.vercel.app](https://crm-score-push.vercel.app)** (synthetic data, generated from this repo's committed outputs)
+
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
