@@ -8,6 +8,8 @@
 > **Synthetic data.** Harborview Online is fictional. Every cohort count, CRM write, and task
 > total in this repo comes from the seeded generator. They are not Collegis Education results.
 
+![Demo batch results on synthetic students: 48 scored, 48 CRM contacts upserted, 33 outreach tasks opened, 0 contract rejections (synthetic data)](docs/demo_results.png)
+
 ## What this shows
 
 An end-to-end forward-deployed engagement pattern:
