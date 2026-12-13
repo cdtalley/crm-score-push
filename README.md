@@ -11,7 +11,7 @@
 [![CI](https://github.com/cdtalley/crm-score-push/actions/workflows/ci.yml/badge.svg)](https://github.com/cdtalley/crm-score-push/actions/workflows/ci.yml)
 
 > **Synthetic data.** Harborview Online is fictional. Every cohort count, CRM write, and task
-> total in this repo comes from the seeded generator. They are not a client's results.
+> total in this repo comes from the seeded generator. They are not Collegis Education results.
 
 ![Demo batch results on synthetic students: 48 scored, 48 CRM contacts upserted, 33 outreach tasks opened, 0 contract rejections (synthetic data)](docs/demo_results.png)
 
@@ -29,12 +29,12 @@ An end-to-end forward-deployed engagement pattern:
    Salesforce-style CRM, open Tasks for Medium / High bands.
 4. **Rollout / handoff**: canary plan, monitoring, runbook, checklist.
 
-**Real experience (résumé):** for a higher-education services client, Drake Talley rebuilt a
-student churn and outreach model after an inherited "not enough data" verdict. He removed
-target leakage, rebuilt prediction-time features across CRM, Google Analytics, and SIS data
-with PII redaction, reached **0.81 test AUC**, and delivered Looker Studio views. This
-repository is not that engagement. It is the handoff pattern on synthetic students and a
-local CRM stand-in.
+**Real experience (CV):** for **Collegis Education**, Drake Talley built student-outreach
+and churn pipelines on CRM, Google Analytics, and SIS data after an inherited "not enough
+data" verdict. He removed target leakage, rebuilt prediction-time features with PII
+redaction, reached **0.81 test AUC**, shipped Looker Studio outputs for leadership, and
+the model output went into Salesforce. This repository is not that engagement. It is the
+same handoff pattern on synthetic students and a local CRM stand-in.
 
 ## Design decisions
 
