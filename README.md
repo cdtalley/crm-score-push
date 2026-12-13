@@ -29,11 +29,17 @@ An end-to-end forward-deployed engagement pattern:
    Salesforce-style CRM, open Tasks for Medium / High bands.
 4. **Rollout / handoff**: canary plan, monitoring, runbook, checklist.
 
-**Real experience (CV only):** at Collegis Education, Drake Talley rebuilt student outreach and
-churn pipelines on CRM, Google Analytics, and SIS data after a stalled “not enough data”
-verdict: target leakage removed, PII redaction in the feature path, **0.81 test AUC**, Looker
-Studio for leadership. Model output fed CRM outreach workflows. This repo demonstrates that
-**integration pattern** with synthetic students and a local CRM stand-in.
+**Real experience (CV):** for **Collegis Education**, Drake Talley built student-outreach
+and churn pipelines on CRM, Google Analytics, and SIS data after an inherited "not enough
+data" verdict. He removed target leakage, rebuilt prediction-time features with PII
+redaction, reached **0.81 test AUC**, shipped Looker Studio outputs for leadership, and
+the model output went into Salesforce. This repository is not that engagement. It is the
+same handoff pattern on synthetic students and a local CRM stand-in.
+
+## Design decisions
+
+- Every score is checked against the data contract in `contract.py` before `upsert_contact`. Rows that fail validation are counted in `n_rejected` and are not written (`push.py`).
+- The CRM is a local stand-in (`crm.py`), not a Salesforce org. Tasks are opened only for the Medium and High bands.
 
 ## Architecture
 
