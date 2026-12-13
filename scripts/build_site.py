@@ -113,6 +113,7 @@ replay_html = f"""
 """
 
 body = ""
+body += section("plain", "In plain language", "<p>A university can have a model that says which students might drop out, but advisors keep working from static lists unless those scores reach the system they use every day. This project shows the full hand-off: agree on what is needed, check each score before it is accepted, write it into a stand-in for the CRM, and open follow-up tasks for medium- and high-risk students. In the synthetic demo, 48 students were scored, 48 contact records were written, 33 follow-up tasks were opened and no rows were rejected. A model only pays off when someone acts on its output, and this is the part that makes that happen.</p>")
 body += section(
     "what",
     "What this is",
